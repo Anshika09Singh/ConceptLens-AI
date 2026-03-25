@@ -1,0 +1,12 @@
+Quadratic Equations:
+A quadratic equation is a polynomial equation of degree 2. 
+Example: ax² + bx + c = 0
+
+Factorization Method:
+Factorization means writing a quadratic equation as product of two binomials.
+
+Chain Rule:
+Chain rule is used to differentiate composite functions.
+
+Photosynthesis:
+Photosynthesis is the process by which plants convert light energy into chemical energy.

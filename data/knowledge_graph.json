@@ -1,0 +1,15 @@
+{
+  "Quadratic Equations": {
+    "prerequisite": ["Algebra Basics"],
+    "methods": ["Factorization", "Quadratic Formula"],
+    "related": ["Parabola Graph"]
+  },
+  "Chain Rule": {
+    "prerequisite": ["Derivative Basics"],
+    "related": ["Product Rule", "Composite Functions"]
+  },
+  "Photosynthesis": {
+    "prerequisite": ["Plant Biology"],
+    "related": ["Chlorophyll", "Light Reaction"]
+  }
+}
